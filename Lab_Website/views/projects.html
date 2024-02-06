@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ima Mervin</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link href="https://fonts.googleapis.com/css2?family=Economica:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            position: relative;
+            font-family: 'Economica', sans-serif;
+            /* Add this line to set the font */
+            min-height: 100vh;
+            /* Set minimum height to 100% of the viewport height */
+            margin: 0;
+            /* Remove default margin */
+        }
+
+        .icon-img {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 30px;
+            /* Adjust the width as needed */
+            height: auto;
+            /* Maintain aspect ratio */
+        }
+
+        h1,
+        h2,
+        h3,
+        p,
+        a {
+            font-family: 'Economica', sans-serif;
+            /* Add this line to set the font */
+        }
+
+        #ima-mervin-title,
+        #about-me-title {
+            font-size: 5rem;
+            /* Adjust the font size as needed */
+        }
+
+        #self-desc {
+            font-size: 20rem;
+            /* Twice the size of the original */
+        }
+
+        #footer {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background-color: #343a40;
+            /* Adjust the color as needed */
+            color: white;
+            /* Adjust the text color as needed */
+            padding: 1rem;
+            /* Adjust the padding as needed */
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hobbies.html">Hobbies</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="projects.html">Projects</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <img src="../resources/img/img1.png" alt="Icon" class="icon-img">
+    <!-- Carousel for Projects -->
+    <!-- Carousel for Projects -->
+<div id="projects" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+      <!-- Project Slide 1 -->
+      <div class="carousel-item active" id="carousel-item-1">
+          <img src="../resources/img/img7.png" class="d-block mx-auto" alt="Project 1 Image">
+          <div class="text-center mt-3">
+              <h5>Dungeons Escape</h5>
+              <p>This was the final project I did for CSCI 1300 : Introduction to Computer Science. <br>
+                  The game's goal is to escape a dungeon created by an evil Sorcerer, 
+                  navigating through monsters, puzzles, and characters. Sessions vary <br>
+                  based on the dungeon master's story and player reactions.
+                  The objective is to exit with as many alive party members as<br>
+                  possible, facing hunger, risks, and actions like fighting and interacting. 
+                  The Sorcerer threatens to destroy the dungeon, ending the game, adding urgency to the journey.
+          </div>
+      </div>
+
+      <!-- Project Slide 2 -->
+      <div class="carousel-item" id="carousel-item-2">
+          <img src="../resources/img/img9.png" class="d-block mx-auto" alt="Project 2 Image">
+          <div class="text-center mt-3">
+              <h5>Project Chakra</h5>
+              <p>This was an innovative business plan that I developed for 2022 DECA State Compeition. <br>
+                 Project Chakra is an Innovative Business Service Plan that aims to fight issues such as global warming,<br>
+                  climate change, industrial waste production, and health crisis. Innovating on the idea of <br>
+                  Project iSense - an initiative aimed at reducing the greenhouse gas emissions responsible for climate <br>
+                  change by implementing low-cost CO2 sensors and identifying and quantifying hotspots of emissions. <br>
+                  Project Chakra aims to use existing CO2 sensors to identify hotspots in industrial segments and rural/urban
+                  <br> development to implement the plan.  In the industrial segment, the plan consists of capturing and <br>
+                   separating emitted gasses based on their density from the manufacturing process and reusing them for <br>
+                  methanotrophs to create biodegradable plastic and aquaponic to create an environment for pisciculture and <br>
+                   grow bed for edible plants. In rural/urban developments, the plan comprises implementing solar panels on <br>
+                   the sunny side of the roof and rooftop plantations with carbon-sequestrating plants on the other side. <br>
+                  With these two segments of Project Chakra, we can control rapid climate change and global warming to some 
+                  <br>extent as well as industrial waste production and health crises.</p>
+              <!-- Add links/buttons for project 2 -->
+          </div>
+      </div>
+
+      <!-- Project Slide 3 -->
+      <div class="carousel-item" id="carousel-item-2">
+          <img src="../resources/img/img8.png" class="d-block mx-auto" alt="Project 2 Image">
+          <div class="text-center mt-3">
+              <h5>AI Fashion Organizer</h5>
+              <p>Currently developing a business plan for an AI fashion closet organizer <br>
+                 for the BUSM 4010 - Professional Capstone Development. 
+                .</p>
+              <!-- Add links/buttons for project 2 -->
+          </div>
+      </div>
+  </div>
+  <!-- Carousel Controls -->
+  <a class="carousel-control-prev" href="#projects" role="button" data-bs-slide="prev" id="carousel-prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+  </a>
+  <a class="carousel-control-next" href="#projects" role="button" data-bs-slide="next" id="carousel-next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+  </a>
+</div>
+
+<!-- Carousel Indicators -->
+<ol class="carousel-indicators" id="carousel-bottom-indicators">
+  <li data-bs-target="#projects" data-bs-slide-to="0" class="active indicator-small"></li>
+  <li data-bs-target="#projects" data-bs-slide-to="1" class="indicator-small"></li>
+  <li data-bs-target="#projects" data-bs-slide-to="2" class="indicator-small"></li>
+</ol>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+<!-- Footer -->
+<footer class="bg-dark text-light text-center py-3" id="footer">
+  <!-- Social Media Links -->
+  <a href="https://www.linkedin.com/in/ima-mervin-a54a02213/" class="text-light mx-2"><i class="fab fa-linkedin"></i></a>
+</footer>
+
+<!-- Bootstrap JS and Font Awesome Icons -->
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+<script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</body>
+</html>
